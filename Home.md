@@ -9,7 +9,8 @@ Here is the first draft for the design document of the toolbox :
     - Stochastic MCMC based identification
     - SBML import support
 ## Example
-> import biosysid as bid
+>>>
+ import biosysid as bid
 % Import a model to create a biosysid Model object
 model1 = bid.import_sbml('sbml.xml')
 % Supports SBML rate rules, initial assignments, and other SBML level 3 core features (packages not supported)
@@ -30,7 +31,7 @@ timepoints = np.linspace(t_exp()[0],t_exp()[-1],len(t_exp())
 simtime, simdata = model.simulate_bioscrape(timepoints, 'stochastic')
 plt.plot(simtime, simdata)
 plt.show()
-% Analysis
+%Analysis
 list_of_measurements = ['x','y'] %outputs being measured
 list_of_timepoints = [t_exp, t_exp] % time range for which the output is measured
 list_of_intervals = [5, 10] % time interval between each measurements above
@@ -47,6 +48,7 @@ fit_model, id_params = model.run_mcmc(params, prior, timepoints, nwalkers = 4 * 
 fit_model.export_sbml('sbml_fit.xml')
 % Optionally, write a bioscrape file.
 fit_model.export_bioscrape('bs_fit.xml')
+
 
 ## Classe structure:
 ### Model - 
