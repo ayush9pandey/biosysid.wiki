@@ -15,7 +15,8 @@ Here is the first draft for the design document of the toolbox :
 import biosysid as bid
 % Import a model to create a biosysid Model object
 model1 = bid.import_sbml('sbml.xml')
-% Supports SBML rate rules, initial assignments, and other SBML level 3 core features (packages not supported)
+% Supports SBML rate rules, initial assignments, 
+and other SBML level 3 core features (packages not supported)
 % (Optional) model = bid.import_bioscrape('bs.xml')
 % (Optional) model = bid.import_ode(ode_function)
 % Print out parameters (dict)
@@ -44,7 +45,8 @@ model.analysis_sens(list_of_measurements, list_of_timepoints, list_of_intervals,
 params = model.analysis_ident(list_of_measurements, list_of_timepoints, list_of_intervals, initial_params, initial_species)
 % Parameter identification
 prior = {'k_c' = [1e-3, 1e3],'k1' = [1e-2, 1e5]}
-fit_model, id_params = model.run_mcmc(params, prior, timepoints, nwalkers = 4 * len(params), nsteps = 50, plot_show = True)
+fit_model, id_params = model.run_mcmc(params, prior, 
+timepoints, nwalkers = 4 * len(params), nsteps = 50, plot_show = True)
 % fit_model is biosysid model object with identified parameters substituted
 % Write the fitted model to SBML/bioscrape
 fit_model.export_sbml('sbml_fit.xml')
