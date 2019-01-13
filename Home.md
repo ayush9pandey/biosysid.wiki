@@ -8,7 +8,9 @@ Here is the first draft for the design document of the toolbox :
     - Use time-series or distributional data or any combination 
     - Stochastic MCMC based identification
     - SBML import support
+
 ## Example
+
 ```
 import biosysid as bid
 % Import a model to create a biosysid Model object
@@ -61,7 +63,6 @@ fit_model.export_bioscrape('bs_fit.xml')
     - get_parameters
     - set_species
     - set_parameters
-    
     - export
     - analysis
     - run_mcmc
