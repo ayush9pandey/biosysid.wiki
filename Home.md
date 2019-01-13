@@ -9,8 +9,8 @@ Here is the first draft for the design document of the toolbox :
     - Stochastic MCMC based identification
     - SBML import support
 ## Example
->>>
- import biosysid as bid
+```
+import biosysid as bid
 % Import a model to create a biosysid Model object
 model1 = bid.import_sbml('sbml.xml')
 % Supports SBML rate rules, initial assignments, and other SBML level 3 core features (packages not supported)
@@ -48,12 +48,13 @@ fit_model, id_params = model.run_mcmc(params, prior, timepoints, nwalkers = 4 * 
 fit_model.export_sbml('sbml_fit.xml')
 % Optionally, write a bioscrape file.
 fit_model.export_bioscrape('bs_fit.xml')
+```
 
-
-## Classe structure:
+## Class structure:
 ### Model - 
 #### Data Attributes - 
-    - name - string representing the name of the model, usually borrowed directly from SBML model name (or id, if name is not available), for bioscrape imported models, a new name is allotted
+    - name : string representing the name of the model, usually borrowed directly from SBML model name (or id, if name is not available)
+
     
 #### Methods -
     - get_species
