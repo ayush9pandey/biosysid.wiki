@@ -4,8 +4,8 @@ Here is the first draft for the design document of the toolbox :
 
 ## Key features 
     - Parameter identifiability analysis 
-    - Sensitivity analysis
-    - Use time-series or distributional data or any combination 
+    - Sensitivity analysis for time-series and distributional data
+    - Use multiple data types for parameter identification
     - Stochastic MCMC based identification
     - SBML import support
 
