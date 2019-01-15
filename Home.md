@@ -30,7 +30,7 @@ data = import_timeseries('data.csv',time_column = 1, value_column = 2, propertie
 
 % Plot experimental data
 import matplotlib.pyplot as plt
-plt.plot(data.get_time(),data.get_value())
+plt.plot(data.get_time(),data.get_values())
 
 % Initial simulation data
 t_exp = data.get_time()
@@ -67,7 +67,7 @@ fit_model.export_bioscrape('bs_fit.xml')
 ### Model - 
 #### Data Attributes - 
     - name : string representing the name of the model
-    - params : dictionary consisting of all model parameter names and values
+    - parameters : dictionary consisting of all model parameter names and values
     - species : dictionary consisting of all model species names and amounts
 #### Methods -
     - get_species
@@ -80,13 +80,37 @@ fit_model.export_bioscrape('bs_fit.xml')
     - run_mcmc
     - simulate
 
-### Data - 
+### TimeSeries - 
 #### Data Attributes - 
-
-#### Methods - 
-
-
-### Class 3 -
+    - id - Identifier for the data set
+    - time - List of time samples in the time series data object
+    - values - List of values corresponding to the time samples
+#### Methods -
+    - get_id 
+    - set_id
+    - get_time
+    - set_time
+    - get_values
+    - set_values
+    - append_time
+    - append_values
+### Distribution -
 #### Data Attributes - 
-
+    - id - Identifier for the data set
+    - index - List of indexes for the distributional data object
+    - values - List of values corresponding to the indexes
 #### Methods - 
+    - get_id 
+    - set_id
+    - get_index
+    - get_values
+    - set_index
+    - set_values
+    - append_index
+    - append_values
+### Other core methods - 
+    - import_timeseries
+    - import_distribution
+    - import_bioscrape
+    - import_sbml
+    - import_ode
