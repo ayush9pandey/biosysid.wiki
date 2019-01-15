@@ -67,13 +67,26 @@ fit_model.export_bioscrape('bs_fit.xml')
 ### Model - 
 #### Data Attributes - 
     - name : string representing the name of the model
-    
+    - params : dictionary consisting of all model parameter names and values
+    - species : dictionary consisting of all model species names and amounts
 #### Methods -
     - get_species
     - get_parameters
     - set_species
     - set_parameters
     - export
-    - analysis
+    - analysis_sens
+    - analysis_ident
     - run_mcmc
     - simulate
+
+### Data - 
+#### Data Attributes - 
+
+#### Methods - 
+
+
+### Class 3 -
+#### Data Attributes - 
+
+#### Methods - 
